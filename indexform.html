@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>K-Barna</title>
+    <meta name="description" content="Tienda especializada en música coreana y fan merchandising en Barcelona. Álbumes de K-Pop, photocards, ilustraciones y productos exclusivos.">
+    <link rel="icon" type="image/x-icon" href="D:\VIR\Virginia Confección Web\M3\image\notas-musicales.png">
+    <link rel="stylesheet" type="text/css" href="styles.css">
+</head>
+<body>
+
+        <!-- NAVBAR -->
+<nav class="kbarna-navbar">
+    <div class="nav-container">
+        <!-- Logo -->
+        <div class="nav-logo">
+            <a href="#">
+                <img src="D:\VIR\Virginia Confección Web\M3\image\kbarna w2.png" alt="K-Barna Logo">
+            </a>
+        </div>
+
+        <!-- Menú principal -->
+          <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html#news" class="nav-link">Pre-Orders</a>
+                </li>
+                <li class="nav-item">
+                    <a href="index.html#albums" class="nav-link">Álbumes</a>
+                </li>
+                <li class="nav-item">
+                    <a href="index.html#merch" class="nav-link">Merch</a>
+                </li>
+                <li class="nav-item">
+                    <a href="index.html#dmgsales" class="nav-link">Ofertas</a>
+                </li>
+                <li class="nav-item">
+                    <a href="indexkplanes.html" class="nav-link">K-Plans</a>
+                </li>
+                <li class="nav-item">
+                    <a href="indexcustom.html" class="nav-link">Custom</a>
+                </li>
+                <li class="nav-item">
+                    <a href="indexcontacto.html" class="nav-link">Contacto</a>
+                </li>
+            </ul>
+
+        <!-- Menú hamburguesa (mobile) -->
+        <div class="hamburger">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+    </div>
+</nav>
+
+    <!-- FORM -->
+    <div class="album-request-container">
+        <h1 class="album-request-title">Solicitar Álbum No Disponible</h1>
+        <p class="album-request-subtitle">¿No encuentras el álbum que buscas? ¡Solicítalo y te notificaremos cuando esté disponible!</p>
+        
+        <form action="https://formspree.io/f/xldowrqp"method="POST">
+            <div class="album-request-grid">
+                <div class="form-group">
+                    <label for="artist">Artista/Grupo:</label>
+                    <input type="text" id="artist" name="artist" required>
+                    <p class="hint">Ejemplo: BTS, BLACKPINK, TWICE</p>
+                </div>
+                
+                <div class="form-group">
+                    <label for="album-name">Nombre del Álbum:</label>
+                    <input type="text" id="album-name" name="album-name" required>
+                    <p class="hint">Ejemplo: MAP OF THE SOUL: 7, BORN PINK</p>
+                </div>
+                
+                <div class="form-group">
+                    <label for="album-version">Versión/Edición:</label>
+                    <input type="text" id="album-version" name="album-version">
+                    <p class="hint">Ejemplo: Version A, Digipack, Limited Edition</p>
+                </div>
+                
+                <div class="form-group">
+                    <label for="release-year">Año de Lanzamiento:</label>
+                    <input type="number" id="release-year" name="release-year" min="1990" max="2025" value="2023">
+                </div>
+                
+                <div class="form-group">
+                    <label for="category">Categoría:</label>
+                    <select id="category" name="category" required>
+                        <option value="">Selecciona una categoría</option>
+                        <option value="full-album">Álbum Completo</option>
+                        <option value="mini-album">Mini Álbum</option>
+                        <option value="single">Single</option>
+                        <option value="special-edition">Edición Especial</option>
+                        <option value="repackage">Repackage</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="urgency">Urgencia:</label>
+                    <select id="urgency" name="urgency">
+                        <option value="low">Baja - Me gustaría tenerlo algún día</option>
+                        <option value="medium" selected>Media - Me interesa comprarlo pronto</option>
+                        <option value="high">Alta - ¡Lo necesito ya!</option>
+                    </select>
+                </div>
+                
+                <div class="form-group full-width">
+                    <label for="additional-info">Información Adicional:</label>
+                    <textarea id="additional-info" name="additional-info" placeholder="Incluye cualquier información que pueda ayudarnos a encontrar el álbum (número de catálogo, detalles específicos, etc.)"></textarea>
+                </div>
+                
+                <div class="form-group full-width">
+                    <label for="reference-image">Imagen de Referencia (opcional):</label>
+                    <input type="file" id="reference-image" name="reference-image" accept="image/*">
+                    <p class="hint">Puedes subir una imagen del álbum para ayudarnos a identificarlo</p>
+                </div>
+                
+                <div class="form-group full-width">
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="notify-me" name="notify-me" checked>
+                        <label for="notify-me">Notificarme por correo cuando el álbum esté disponible</label>
+                    </div>
+                    
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="pre-order" name="pre-order">
+                        <label for="pre-order">Estoy interesado en pre-ordenar si es posible</label>
+                    </div>
+                </div>
+                
+                <div class="form-group full-width">
+                    <label for="email">Correo Electrónico:</label>
+                    <input type="email" id="email" name="email" required>
+                    <p class="hint">Te contactaremos en esta dirección cuando el álbum esté disponible</p>
+                </div>
+            </div>
+            
+            <div class="album-preview" id="album-preview">
+                <h4>Resumen de tu solicitud:</h4>
+                <p><strong>Artista:</strong> <span id="preview-artist"></span></p>
+                <p><strong>Álbum:</strong> <span id="preview-album"></span></p>
+                <p><strong>Versión:</strong> <span id="preview-version"></span></p>
+                <p><strong>Año:</strong> <span id="preview-year"></span></p>
+            </div>
+            
+            <div class="buttons">
+                <button type="submit" class="btn-submit">Enviar Solicitud</button>
+                <button type="reset" class="btn-reset">Limpiar Formulario</button>
+            </div>
+        </form>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="kbarna-footer">
+    <div class="footer-container">
+        <!-- Primera sección: Shop, About, Contacto, Ayuda -->
+        <div class="footer-main">
+            <div class="footer-section">
+                <h3>Shop</h3>
+                <ul>
+                    <li><a href="#albums">Álbumes</a></li>
+                    <li><a href="#merch">Merchandising</a></li>
+                    <li><a href="#news">Pre-orders</a></li>
+                    <li><a href="#dmgsales">Ofertas</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>About</h3>
+                <div class="footer-subsection">
+                    <h4>Búsqueda</h4>
+                    <ul>
+                        <li><a href="#">Política de Envío</a></li>
+                        <li><a href="#">Política de Cambio y Devolución</a></li>
+                        <li><a href="#">Política de Pre-Orden</a></li>
+                    </ul>
+                </div>
+                <div class="footer-subsection">
+                    <h4>Sobre Nosotros</h4>
+                    <ul>
+                        <li><a href="#">Garantía 100% Original</a></li>
+                        <li><a href="#">Métodos de Pago</a></li>
+                        <li><a href="#">Política de Privacidad</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Contacto</h3>
+                <div class="contact-info">
+                    <p><strong>K-BARNA STORE</strong></p>
+                    <p>Calle Carreteria 67 Local 1</p>
+                    <p>29008 Barcelona</p>
+                    <p>info@kbarna.es</p>
+                    <p>+34 123 456 789</p>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Ayuda</h3>
+                <ul>
+                    <li><a href="#">Preguntas frecuentes</a></li>
+                    <li><a href="#">Contáctanos</a></li>
+                    <li><a href="#">Términos del servicio</a></li>
+                    <li><a href="#">Aviso Legal</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <!-- Tercera sección: Copyright -->
+        <div class="footer-bottom">
+            <div class="copyright">
+                <p>&copy; 2025. K-Barna España. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </div>
+</footer>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,339 @@
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Holders para Photocards - Presupuestos Personalizados</title>
+    <meta name="description" content="Tienda especializada en música coreana y fan merchandising en Barcelona. Álbumes de K-Pop, photocards, ilustraciones y productos exclusivos.">
+    <link rel="icon" type="image/x-icon" href="D:\VIR\Virginia Confección Web\M3\image\notas-musicales.png">
+    <link rel="stylesheet" type="text/css" href="styles.css">
+</head>
+<body>
+
+        <!-- NAVBAR -->
+<nav class="kbarna-navbar">
+    <div class="nav-container">
+        <!-- Logo -->
+        <div class="nav-logo">
+            <a href="index.html">
+                <img src="D:\VIR\Virginia Confección Web\M3\image\kbarna w2.png" alt="K-Barna Logo">
+            </a>
+        </div>
+
+        <!-- Menú principal -->
+          <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html#news" class="nav-link">Pre-Orders</a>
+                </li>
+                <li class="nav-item">
+                    <a href="index.html#albums" class="nav-link">Álbumes</a>
+                </li>
+                <li class="nav-item">
+                    <a href="index.html#merch" class="nav-link">Merch</a>
+                </li>
+                <li class="nav-item">
+                    <a href="index.html#dmgsales" class="nav-link">Ofertas</a>
+                </li>
+                <li class="nav-item">
+                    <a href="indexkplanes.html" class="nav-link">K-Plans</a>
+                </li>
+                <li class="nav-item">
+                    <a href="indexcustom.html" class="nav-link">Custom</a>
+                </li>
+                <li class="nav-item">
+                    <a href="indexcontacto.html" class="nav-link">Contacto</a>
+                </li>
+            </ul>
+
+        <!-- Menú hamburguesa (mobile) -->
+        <div class="hamburger">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+    </div>
+</nav>
+
+    <!-- Main Hero Section - Estilo diferente -->
+    <section class="main-hero">
+        <div class="main-hero-content">
+            <h1 class="main-hero-title">HOLDERS PARA PHOTOCARDS</h1>
+            <p class="main-hero-text">Impresos sobre metacrilato transparente o de colores, a una o dos capas, escoge entre diferentes acabados. Perfectos para proteger y mostrar tus photocards favoritas.</p>
+            <p class="main-hero-text">Todos nuestros holders incluyen una capa de barniz brillante que protege tus diseños a la vez que los resalta.</p>
+            <div class="main-hero-cta">
+                <a href="#formulario" class="main-cta-button">Pide tu presupuesto</a>
+                <a href="#options" class="main-cta-button secondary">Cómo pedir</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Options Section -->
+    <section class="options-section" id="options">
+        <div class="container">
+            <h2 class="section-title">¿Cómo quieres tu holder?</h2>
+            <div class="options-container">
+                <div class="option-card">
+                    <div class="option-icon">1</div>
+                    <h3 class="option-title">Ya tienes el diseño</h3>
+                    <p class="option-description">Perfecto si ya tienes tu diseño listo y solo necesitas que lo imprimamos en alta calidad.</p>
+                    <ul class="option-features">
+                        <li>Envíanos tus archivos listos para imprimir</li>
+                        <li>Impresión en metacrilato de alta calidad</li>
+                        <li>Acabado profesional con barniz brillante</li>
+                        <li>Precios base según tabla de tarifas</li>
+                    </ul>
+                    <div class="option-price">Precios base</div>
+                    <a href="#formulario" class="option-cta" data-service="impresion">Solicitar presupuesto</a>
+                </div>
+                <div class="option-card">
+                    <div class="option-icon">2</div>
+                    <h3 class="option-title">Te lo creamos nosotros</h3>
+                    <p class="option-description">Ideal si necesitas ayuda con el diseño. Nuestro equipo creará un diseño único para ti.</p>
+                    <ul class="option-features">
+                        <li>Diseño personalizado por nuestro equipo</li>
+                        <li>Revisión y ajustes hasta que estés satisfecho</li>
+                        <li>Impresión en metacrilato de alta calidad</li>
+                        <li>Acabado profesional con barniz brillante</li>
+                    </ul>
+                    <div class="option-price">Precio base + 30%</div>
+                    <a href="#formulario" class="option-cta" data-service="diseno">Solicitar presupuesto</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Form Section -->
+    <section class="formulario-section" id="formulario">
+        <div class="formulario-container">
+            <h2 class="form-title">PIDE TU PRESUPUESTO</h2>
+            <p class="form-subtitle">Te enviaremos tu presupuesto personalizado sin compromiso al mail en 24h.</p>
+            
+            <form action="https://formspree.io/f/xyzbdgrb"method="POST">
+                <div class="form-group">
+                    <label class="form-label">Nombre</label>
+                    <input type="text" class="form-input" placeholder="Tu nombre completo" required>
+                </div>
+                
+                <div class="form-group">
+                    <label class="form-label">Email</label>
+                    <input type="email" class="form-input" placeholder="tu@email.com" required>
+                </div>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label class="form-label">Cantidad de holders</label>
+                        <input type="number" class="form-input" min="1" placeholder="Ej: 50" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label">Medidas</label>
+                        <select class="form-select" required>
+                            <option value="">Selecciona un tamaño</option>
+                            <option value="1.5">1,5cm</option>
+                            <option value="2.5">2,5cm</option>
+                            <option value="4">4cm</option>
+                            <option value="5">5cm</option>
+                            <option value="6">6cm</option>
+                            <option value="7.5">7,5cm</option>
+                        </select>
+                    </div>
+                </div>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label class="form-label">Impresión</label>
+                        <select class="form-select" required>
+                            <option value="">Selecciona tipo de impresión</option>
+                            <option value="una">Una cara</option>
+                            <option value="doble">Doble cara</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label">Número de diseños</label>
+                        <input type="number" class="form-input" min="1" placeholder="Ej: 5" required>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label class="form-label">Tipo de servicio</label>
+                    <div class="service-options">
+                        <div class="service-option" data-service="impresion">
+                            <div class="service-name">Solo impresión</div>
+                            <div class="service-price">Precio base</div>
+                        </div>
+                        <div class="service-option" data-service="diseno">
+                            <div class="service-name">Diseño + Impresión</div>
+                            <div class="service-price">+30% al precio base</div>
+                        </div>
+                    </div>
+                    <input type="hidden" id="serviceType" name="serviceType" value="">
+                </div>
+                
+                <div class="form-group">
+                    <label class="form-label">Acabados</label>
+                    <select class="form-select">
+                        <option value="barniz">Barniz gloss (incluido)</option>
+                        <option value="epoxy">Epoxy</option>
+                        <option value="epoxy-glitter">Epoxy glitter</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label class="form-label">Mensaje</label>
+                    <textarea class="form-textarea" placeholder="Escribe aquí los detalles de tu pedido, especificaciones especiales o cualquier duda que tengas..."></textarea>
+                </div>
+                
+                <button type="submit" class="submit-btn">Solicitar presupuesto</button>
+            </form>
+        </div>
+    </section>
+
+       <!-- FOOTER -->
+    <footer class="kbarna-footer">
+    <div class="footer-container">
+        <!-- Primera sección: Shop, About, Contacto, Ayuda -->
+        <div class="footer-main">
+            <div class="footer-section">
+                <h3>Shop</h3>
+                <ul>
+                    <li><a href="#albums">Álbumes</a></li>
+                    <li><a href="#merch">Merchandising</a></li>
+                    <li><a href="#news">Pre-orders</a></li>
+                    <li><a href="#dmgsales">Ofertas</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>About</h3>
+                <div class="footer-subsection">
+                    <h4>Búsqueda</h4>
+                    <ul>
+                        <li><a href="#">Política de Envío</a></li>
+                        <li><a href="#">Política de Cambio y Devolución</a></li>
+                        <li><a href="#">Política de Pre-Orden</a></li>
+                    </ul>
+                </div>
+                <div class="footer-subsection">
+                    <h4>Sobre Nosotros</h4>
+                    <ul>
+                        <li><a href="#">Garantía 100% Original</a></li>
+                        <li><a href="#">Métodos de Pago</a></li>
+                        <li><a href="#">Política de Privacidad</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Contacto</h3>
+                <div class="contact-info">
+                    <p><strong>K-BARNA STORE</strong></p>
+                    <p>Calle Carreteria 67 Local 1</p>
+                    <p>29008 Barcelona</p>
+                    <p>info@kbarna.es</p>
+                    <p>+34 123 456 789</p>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Ayuda</h3>
+                <ul>
+                    <li><a href="#">Preguntas frecuentes</a></li>
+                    <li><a href="#">Contáctanos</a></li>
+                    <li><a href="#">Términos del servicio</a></li>
+                    <li><a href="#">Aviso Legal</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <!-- Tercera sección: Copyright -->
+        <div class="footer-bottom">
+            <div class="copyright">
+                <p>&copy; 2025. K-Barna España. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </div>
+</footer>
+
+    <script>
+        // Selección de tipo de servicio desde las tarjetas
+        document.querySelectorAll('.option-cta').forEach(cta => {
+            cta.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                // Obtener el tipo de servicio desde el atributo data-service
+                const serviceType = this.getAttribute('data-service');
+                
+                // Seleccionar automáticamente la opción correspondiente en el formulario
+                document.querySelectorAll('.service-option').forEach(option => {
+                    option.classList.remove('selected');
+                    if (option.getAttribute('data-service') === serviceType) {
+                        option.classList.add('selected');
+                    }
+                });
+                
+                // Actualizar valor del campo oculto
+                document.getElementById('serviceType').value = serviceType;
+                
+                // Hacer scroll al formulario
+                document.getElementById('formulario').scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Selección de tipo de servicio desde el formulario
+        document.querySelectorAll('.service-option').forEach(option => {
+            option.addEventListener('click', function() {
+                // Remover clase selected de todas las opciones
+                document.querySelectorAll('.service-option').forEach(opt => {
+                    opt.classList.remove('selected');
+                });
+                
+                // Añadir clase selected a la opción clickeada
+                this.classList.add('selected');
+                
+                // Actualizar valor del campo oculto
+                document.getElementById('serviceType').value = this.getAttribute('data-service');
+            });
+        });
+
+        // Envío del formulario
+        document.getElementById('budgetForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Validar que se haya seleccionado un tipo de servicio
+            if (!document.getElementById('serviceType').value) {
+                alert('Por favor, selecciona un tipo de servicio (Solo impresión o Diseño + Impresión)');
+                return;
+            }
+            
+            // Aquí iría la lógica para enviar el formulario
+            alert('¡Gracias por tu solicitud! Te enviaremos el presupuesto en las próximas 24 horas.');
+            this.reset();
+            
+            // Limpiar selección de servicio
+            document.querySelectorAll('.service-option').forEach(opt => {
+                opt.classList.remove('selected');
+            });
+            document.getElementById('serviceType').value = '';
+        });
+
+        // Smooth scroll para los enlaces de navegación
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>

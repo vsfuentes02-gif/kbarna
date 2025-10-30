@@ -1,0 +1,1009 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>K-Barna</title>
+    <meta name="description" content="Tienda especializada en música coreana y fan merchandising en Barcelona. Álbumes de K-Pop, photocards, ilustraciones y productos exclusivos.">
+    <link rel="icon" type="image/x-icon" href="D:\VIR\Virginia Confección Web\M3\image\notas-musicales.png">
+    <link rel="stylesheet" type="text/css" href="styles.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+<nav class="kbarna-navbar">
+    <div class="nav-container">
+        <!-- Logo -->
+        <div class="nav-logo">
+            <a href="#">
+                <img src="D:\VIR\Virginia Confección Web\M3\image\kbarna w2.png" alt="K-Barna Logo">
+            </a>
+        </div>
+
+        <!-- Menú principal -->
+        <ul class="nav-menu">
+            <li class="nav-item">
+                <a href="#news" class="nav-link">Pre-Orders</a>
+            </li>
+            <li class="nav-item">
+                <a href="#albums" class="nav-link">Álbumes</a>
+            </li>
+            <li class="nav-item">
+                <a href="#merch" class="nav-link">Merch</a>
+            </li>
+            <li class="nav-item">
+                <a href="#dmgsales" class="nav-link">Ofertas</a>
+            </li>
+            <li class="nav-item">
+                <a href="#eventos" class="nav-link">K-Plans</a>
+            </li>
+            <li class="nav-item">
+                <a href="#sobre-nosotras" class="nav-link">Custom</a>
+            </li>
+
+            <li class="nav-item">
+                <a href="indexcontacto.html" class="nav-link">Contacto</a>
+            </li>
+        </ul>
+
+        <!-- Menú hamburguesa (mobile) -->
+        <div class="hamburger">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+    </div>
+</nav>
+
+
+    <!-- CARRUSEL -->
+	<div class="slideshow-container">
+
+	    <div class="mySlides fade">
+	      <div class="numbertext">1 / 3</div>
+	      <img src="D:\VIR\Virginia Confección Web\M3\image\carousel1.png" style="width:100%">
+	      <div class="text">STRAY KIDS - DO IT</div>
+	    </div>
+
+	    <div class="mySlides fade">
+	      <div class="numbertext">2 / 3</div>
+	      <img src="D:\VIR\Virginia Confección Web\M3\image\carousel2.png" style="width:100%">
+	      <div class="text">TOMORROW X TOGETHER - STARKISSED</div>
+	    </div>
+
+	    <div class="mySlides fade">
+	      <div class="numbertext">3 / 3</div>
+	      <img src="D:\VIR\Virginia Confección Web\M3\image\carousel3.png" style="width:100%">
+	      <div class="text">BOYNEXTDOOR - THE ACTION</div>
+	    </div>
+
+	    <a class="prev" onclick="plusSlides(-1)">❮</a>
+	    <a class="next" onclick="plusSlides(1)">❯</a>
+
+	</div>
+
+	<div class="dots-wrapper">
+	  <span class="dot" onclick="currentSlide(1)"></span> 
+	  <span class="dot" onclick="currentSlide(2)"></span> 
+	  <span class="dot" onclick="currentSlide(3)"></span> 
+	</div>
+
+	<!-- SECCIÓN PRE-ORDERS -->
+    <section class="pre-orders-section" id="news">
+        <h2 class="section-title">PRÓXIMOS LANZAMIENTOS</h2>
+        
+        <div class="gallery-wrapper">
+            <div class="gallery-container" id="galleryPreOrders">
+                <!-- Item 1 -->
+                <div class="gallery-item" onclick="openModal('modal1')">
+                    <div class="item-image">
+                        <img src="D:\VIR\Virginia Confección Web\M3\image\PO1.png" alt="Season's Greetings" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="gallery-item" onclick="openModal('modal2')">
+                    <div class="item-image">
+                        <img src="D:\VIR\Virginia Confección Web\M3\image\PO2.png" alt="Season's Greetings" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="gallery-item" onclick="openModal('modal3')">
+                    <div class="item-image">
+                        <img src="D:\VIR\Virginia Confección Web\M3\image\PO3.png" alt="Miyeon" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                </div>
+
+                <!-- Item 4 -->
+                <div class="gallery-item" onclick="openModal('modal4')">
+                    <div class="item-image">
+                        <img src="D:\VIR\Virginia Confección Web\M3\image\PO4.png" alt="Season's Greetings" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                </div>
+
+                <!-- Item 5 -->
+                <div class="gallery-item" onclick="openModal('modal5')">
+                    <div class="item-image">
+                        <img src="D:\VIR\Virginia Confección Web\M3\image\PO5.png" alt="Album" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                </div>
+
+                <!-- Item 6 -->
+                <div class="gallery-item" onclick="openModal('modal6')">
+                    <div class="item-image">
+                        <img src="D:\VIR\Virginia Confección Web\M3\image\PO6.png" alt="Greetings" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                </div>
+
+                <!-- Item 7 -->
+                <div class="gallery-item" onclick="openModal('modal7')">
+                    <div class="item-image">
+                        <img src="D:\VIR\Virginia Confección Web\M3\image\PO7.png" alt="Greetings" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Botones de navegación -->
+        <div class="gallery-nav">
+            <button class="nav-btn" onclick="scrollGallery(-300)">❮</button>
+            <button class="nav-btn" onclick="scrollGallery(300)">❯</button>
+        </div>
+    </section>
+
+    <!-- MODALES PARA PRE-ORDERS -->
+    <!-- Modal 1 -->
+    <div id="modal1" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('modal1')">&times;</span>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <img src="D:\VIR\Virginia Confección Web\M3\image\PO1.png" alt="Season's Greetings">
+                </div>
+                <div class="modal-info">
+                    <h2>[Pre-Order] UAU - 2026 SEASON'S GREETINGS [THE NIGHT BLOOM]</h2>
+                    <p class="album-info">Tipo: <strong>Season's Greetings 2026</strong></p>
+                    <p class="release-date">Fecha de lanzamiento: <strong>Noviembre 2025</strong></p>
+                    <p class="description">Kit especial UAU [THE NIGHT BLOOM] incliye: Calendario para el año nuevo, Photobook con fotos temáticas, diario, stickers, photocards y un poster A3.</p>
+                    <div class="modal-price">68,95 €</div>
+                    <button class="pre-order-btn" onclick="handlePreOrder('ARTISTA 1 - Season\'s Greetings')">Hacer Pre-order</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 2 -->
+    <div id="modal2" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('modal2')">&times;</span>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <img src="D:\VIR\Virginia Confección Web\M3\image\PO2.png" alt="Season's Greetings">
+                </div>
+                <div class="modal-info">
+                    <h2>[Pre-Order] ZEROBASEONE - (0_1) WORLD 2026 SEASON'S GREETINGS</h2>
+                    <p class="album-info">Tipo: <strong>Season's Greetings 2026</strong></p>
+                    <p class="release-date">Fecha de lanzamiento: <strong>Noviembre 2025</strong></p>
+                    <p class="description">Kit especial ZB1 (0_1) incluye: Calendario para el año nuevo, Photobook con fotos temáticas, diario, stickers, photocards y un poster A3.</p>
+                    <div class="modal-price">68,95 €</div>
+                    <button class="pre-order-btn" onclick="handlePreOrder('ARTISTA 2 - Special Edition')">Hacer Pre-order</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 3 -->
+    <div id="modal3" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('modal3')">&times;</span>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <img src="D:\VIR\Virginia Confección Web\M3\image\PO3.png" alt="Miyeon">
+                </div>
+                <div class="modal-info">
+                    <h2>[Pre-Order] I-DLE MIYEON - MY, LOVER 2ND MINI ALBUM LP VER</h2>
+                    <p class="album-info">Tipo: <strong>Mini álbum</strong></p>
+                    <p class="release-date">Fecha de lanzamiento: <strong>24 Diciembre 2025</strong></p>
+                    <p class="description">Segundo mini-álbum Miyeon (I-DLE). Con el pre-order del LP incliye un poster de regalo. </p>
+                    <div class="modal-price">68,95 €</div>
+                    <button class="pre-order-btn" onclick="handlePreOrder('ARTISTA 3 - MY')">Hacer Pre-order</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 4 -->
+    <div id="modal4" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('modal4')">&times;</span>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <img src="D:\VIR\Virginia Confección Web\M3\image\PO4.png" alt="Season's Greetings">
+                </div>
+                <div class="modal-info">
+                    <h2>[Pre-Order] STAYC - 2026 SEASON'S GREETINGS</h2>
+                    <p class="album-info">Tipo: <strong>Season's Greetings</strong></p>
+                    <p class="release-date">Fecha de lanzamiento: <strong>Noviembre 2025</strong></p>
+                    <p class="description">Kit especial STAYC [NOW TUNING] incluye: Calendario para el año nuevo, Photobook con fotos temáticas, diario, stickers, photocards y un poster A3.</p>
+                    <div class="modal-price">68,95 €</div>
+                    <button class="pre-order-btn" onclick="handlePreOrder('ARTISTA 4 - Winter Package')">Hacer Pre-order</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 5 -->
+    <div id="modal5" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('modal5')">&times;</span>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <img src="D:\VIR\Virginia Confección Web\M3\image\PO5.png" alt="Album">
+                </div>
+                <div class="modal-info">
+                    <h2>[Pre-Order] STRAY KIDS - DO IT SKZ IT TAPE ALBUM PLATFORM PLVE VER</h2>
+                    <p class="album-info">Tipo: <strong>Álbum</strong></p>
+                    <p class="release-date">Fecha de lanzamiento: <strong>24 Noviembre 2025</strong></p>
+                    <p class="description">Nuevo álbum de SKZ, con el pre-order del LP incliye un poster de regalo.</p>
+                    <div class="modal-price">17,95 €</div>
+                    <button class="pre-order-btn" onclick="handlePreOrder('ARTISTA 5 - New Chapter')">Hacer Pre-order</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 6 -->
+    <div id="modal6" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('modal6')">&times;</span>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <img src="D:\VIR\Virginia Confección Web\M3\image\PO6.png" alt="Greetings">
+                </div>
+                <div class="modal-info">
+                    <h2>[Pre-Order] Hearts2Hearts - 2026 SM ARTIST SEASON'S GREETINGS</h2>
+                    <p class="album-info">Tipo: <strong>Season's Greetings</strong></p>
+                    <p class="release-date">Fecha de lanzamiento: <strong>Noviembre 2025</strong></p>
+                    <p class="description">Kit especial H2H incluye: Calendario para el año nuevo, Photobook con fotos temáticas, diario, stickers, photocards y un poster A3.</p>
+                    <div class="modal-price">73,95 €</div>
+                    <button class="pre-order-btn" onclick="handlePreOrder('ARTISTA 6 - Fan Meeting')">Hacer Pre-order</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 7 -->
+    <div id="modal7" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('modal7')">&times;</span>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <img src="D:\VIR\Virginia Confección Web\M3\image\PO7.png" alt="Greetings">
+                </div>
+                <div class="modal-info">
+                    <h2>[Pre-Order] NCT WISH - 2026 SM ARTIST SEASON'S GREETINGS</h2>
+                    <p class="album-info">Tipo: <strong>Season's Greetings</strong></p>
+                    <p class="release-date">Fecha de lanzamiento: <strong>22 Diciembre 2025</strong></p>
+                    <p class="description">Kit especial NCT WISH incluye: Calendario para el año nuevo, Photobook con fotos temáticas, diario, stickers, photocards y un poster A3.</p>
+                    <div class="modal-price">68,95 €</div>
+                    <button class="pre-order-btn" onclick="handlePreOrder('ARTISTA 7 - Anniversary')">Hacer Pre-order</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+<!-- SECCIÓN NOVEDADES -->
+<section class="news-section" id="albums">
+    <h2 class="section-title">ÁLBUMES Y CD'S</h2>
+    
+    <div class="gallery-wrapper">
+        <div class="gallery-container" id="galleryAlbums">
+            <!-- Item 1 -->
+            <div class="gallery-item" onclick="openModal('modalAlbum1')">
+                <div class="item-image">
+                    <img src="D:\VIR\Virginia Confección Web\M3\image\N1.png" alt="BIBI" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="gallery-item" onclick="openModal('modalAlbum2')">
+                <div class="item-image">
+                    <img src="D:\VIR\Virginia Confección Web\M3\image\N2.png" alt="Demon Hunters" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+            </div>
+
+            <!-- Item 3 -->
+            <div class="gallery-item" onclick="openModal('modalAlbum3')">
+                <div class="item-image">
+                    <img src="D:\VIR\Virginia Confección Web\M3\image\N3.png" alt="Aespa" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+            </div>
+
+            <!-- Item 4 -->
+            <div class="gallery-item" onclick="openModal('modalAlbum4')">
+                <div class="item-image">
+                    <img src="D:\VIR\Virginia Confección Web\M3\image\N4.png" alt="KOF" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+            </div>
+
+            <!-- Item 5 -->
+            <div class="gallery-item" onclick="openModal('modalAlbum5')">
+                <div class="item-image">
+                    <img src="D:\VIR\Virginia Confección Web\M3\image\N5.png" alt="BTS" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+            </div>
+
+            <!-- Item 6 -->
+            <div class="gallery-item" onclick="openModal('modalAlbum6')">
+                <div class="item-image">
+                    <img src="D:\VIR\Virginia Confección Web\M3\image\N6.png" alt="P1H" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+            </div>
+
+            <!-- Item 7 -->
+            <div class="gallery-item" onclick="openModal('modalAlbum7')">
+                <div class="item-image">
+                    <img src="D:\VIR\Virginia Confección Web\M3\image\N7.png" alt="LE SSERAFIM" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Botones de navegación -->
+    <div class="gallery-nav">
+        <button class="nav-btn" onclick="scrollGallery('galleryAlbums', -300)">❮</button>
+        <button class="nav-btn" onclick="scrollGallery('galleryAlbums', 300)">❯</button>
+    </div>
+</section>
+
+<!-- MODALES PARA ÁLBUMES Y CD'S -->
+<!-- Modal 1 - BIBI -->
+<div id="modalAlbum1" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal('modalAlbum1')">&times;</span>
+        <div class="modal-body">
+            <div class="modal-image">
+                <img src="D:\VIR\Virginia Confección Web\M3\image\N1.png" alt="BIBI">
+            </div>
+            <div class="modal-info">
+                <h2>BIBI</h2>
+                <p class="album-info">Álbum: <strong>2nd Album [EVE: ROMANCE]</strong></p>
+                <p class="release-date">Fecha de lanzamiento: <strong>5 Septiembre 2025</strong></p>
+                <p class="description">Segundo álbum de estudio de BIBI que explora temas de amor y desamor. Incluye 10 tracks con sonidos R&B y hip-hop. Edición estándar con photobook de 80 páginas.</p>
+                <div class="modal-price">27,90 €</div>
+                <button class="pre-order-btn" onclick="handleAlbumOrder('BIBI - BADSAAD')">Comprar Ahora</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal 2 - Demon Hunters -->
+<div id="modalAlbum2" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal('modalAlbum2')">&times;</span>
+        <div class="modal-body">
+            <div class="modal-image">
+                <img src="D:\VIR\Virginia Confección Web\M3\image\N2.png" alt="Demon Hunters">
+            </div>
+            <div class="modal-info">
+                <h2>KPOP DEMON HUNTERS</h2>
+                <p class="album-info">Álbum: <strong>O.S.T (FROM THE NETFLIX SERIES) (JEWEL CASE)</strong></p>
+                <p class="release-date">Fecha de lanzamiento: <strong>5 Septiembre 2025</strong></p>
+                <p class="description">Contiene 12 tracks, incluye póster exclusivo.</p>
+                <div class="modal-price">49,90 €</div>
+                <button class="pre-order-btn" onclick="handleAlbumOrder('Demon Hunters - EXISTENCE')">Comprar Ahora</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal 3 - Aespa -->
+<div id="modalAlbum3" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal('modalAlbum3')">&times;</span>
+        <div class="modal-body">
+            <div class="modal-image">
+                <img src="D:\VIR\Virginia Confección Web\M3\image\N3.png" alt="Aespa">
+            </div>
+            <div class="modal-info">
+                <h2>Aespa</h2>
+                <p class="album-info">Álbum: <strong> DIRTY WORK</strong></p>
+                <p class="release-date">Fecha de lanzamiento: <strong>10 Marzo 2024</strong></p>
+                <p class="description">Incluye un photobook de primavera, un CD-R, una pegatina de tatuaje y una tarjeta fotográfica</p>
+                <div class="modal-price">27,90 €</div>
+                <button class="pre-order-btn" onclick="handleAlbumOrder('Aespa - DRAMA')">Comprar Ahora</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal 4 - KOF -->
+<div id="modalAlbum4" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal('modalAlbum4')">&times;</span>
+        <div class="modal-body">
+            <div class="modal-image">
+                <img src="D:\VIR\Virginia Confección Web\M3\image\N4.png" alt="KOF">
+            </div>
+            <div class="modal-info">
+                <h2>KISS OF LIFE</h2>
+                <p class="album-info">Álbum: <strong>224 4TH MINI ALBUM DIGIPACK VER</strong></p>
+                <p class="release-date">Fecha de lanzamiento: <strong>10 Junio de 2025</strong></p>
+                <p class="description"> Incluye: una caja (diferente en cada versión), un set de postales fotográficas (8 uds.) (diferente en cada versión), un libro de fotos acordeón, el Mini CD, un sobre y una tarjeta fotográfica (1 de 12).</p>
+                <div class="modal-price">19,90 €</div>
+                <button class="pre-order-btn" onclick="handleAlbumOrder('KOF - Kingdom of Fantasy')">Comprar Ahora</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal 5 - BTS -->
+<div id="modalAlbum5" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal('modalAlbum5')">&times;</span>
+        <div class="modal-body">
+            <div class="modal-image">
+                <img src="D:\VIR\Virginia Confección Web\M3\image\N5.png" alt="BTS">
+            </div>
+            <div class="modal-info">
+                <h2>BTS</h2>
+                <p class="album-info">Álbum: <strong>RUN BTS POLY HIGHLIGHT PACKAGE</strong></p>
+                <p class="release-date">Fecha de lanzamiento: <strong>24 Abril 2025</strong></p>
+                <p class="description">Incluye: un juego de mesa basado en el programa "Run BTS", un photobook de 96 páginas, y varios accesorios como fichas, dados, cartas (BTS, episodios y ARMY) y hojas de puntuación.</p>
+                <div class="modal-price">60,00 €</div>
+                <button class="pre-order-btn" onclick="handleAlbumOrder('BTS - Proof')">Comprar Ahora</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal 6 - P1Harmony -->
+<div id="modalAlbum6" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal('modalAlbum6')">&times;</span>
+        <div class="modal-body">
+            <div class="modal-image">
+                <img src="D:\VIR\Virginia Confección Web\M3\image\N6.png" alt="P1H">
+            </div>
+            <div class="modal-info">
+                <h2>P1Harmony</h2>
+                <p class="album-info">Álbum: <strong>EX – POP-UP Exclusive (Vinyl Ver.)</strong></p>
+                <p class="release-date">Fecha de lanzamiento: <strong>26 Septiembre 2025</strong></p>
+                <p class="description">Incluye: una portada de álbum de 12 pulgadas, un vinilo rosa melocotón de doble cara, 2 hojas de letras y créditos, 1 fotografía instantánea aleatoria, 4 pegatinas, 1 póster plegable y 1 tarjeta de coleccionista exclusiva del vinilo</p>
+                <div class="modal-price">34,99 €</div>
+                <button class="pre-order-btn" onclick="handleAlbumOrder('P1Harmony - Killin\' It')">Comprar Ahora</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal 7 - LE SSERAFIM -->
+<div id="modalAlbum7" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal('modalAlbum7')">&times;</span>
+        <div class="modal-body">
+            <div class="modal-image">
+                <img src="D:\VIR\Virginia Confección Web\M3\image\N7.png" alt="LE SSERAFIM">
+            </div>
+            <div class="modal-info">
+                <h2>LE SSERAFIM</h2>
+                <p class="album-info">Álbum: <strong>DIFFERENT JAPAN 4TH SINGLE ALBUM STANDARD EDITION</strong></p>
+                <p class="release-date">Fecha de lanzamiento: <strong>24 Julio 2025</strong></p>
+                <p class="description">Incluye: un CD, un libro de letras de 8 páginas y una tarjeta fotográfica de selfie aleatoria de entre 5 tipos. </p>
+                <div class="modal-price">28,99 €</div>
+                <button class="pre-order-btn" onclick="handleAlbumOrder('LE SSERAFIM - EASY')">Comprar Ahora</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+    <!-- SECCIÓN MERCH -->
+    <section class="news-section" id="merch">
+        <h2 class="section-title">MERCHANDISING</h2>
+        
+        <div class="gallery-wrapper">
+            <div class="gallery-container" id="galleryMerch">
+                <!-- Item 1 -->
+                <div class="gallery-item" onclick="openModal('modalMerch1')">
+                    <div class="item-image">
+                        <img src="D:\VIR\Virginia Confección Web\M3\image\M1.png" alt="Light Stick" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="gallery-item" onclick="openModal('modalMerch2')">
+                    <div class="item-image">
+                        <img src="D:\VIR\Virginia Confección Web\M3\image\M2.png" alt="Hoodie" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="gallery-item" onclick="openModal('modalMerch3')">
+                    <div class="item-image">
+                        <img src="D:\VIR\Virginia Confección Web\M3\image\M3.png" alt="Photocard Set" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                </div>
+
+                <!-- Item 4 -->
+                <div class="gallery-item" onclick="openModal('modalMerch4')">
+                    <div class="item-image">
+                        <img src="D:\VIR\Virginia Confección Web\M3\image\M4.png" alt="Poster" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                </div>
+
+                <!-- Item 5 -->
+                <div class="gallery-item" onclick="openModal('modalMerch5')">
+                    <div class="item-image">
+                        <img src="D:\VIR\Virginia Confección Web\M3\image\M5.png" alt="T-shirt" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                </div>
+
+                <!-- Item 6 -->
+                <div class="gallery-item" onclick="openModal('modalMerch6')">
+                    <div class="item-image">
+                        <img src="D:\VIR\Virginia Confección Web\M3\image\M6.png" alt="Keychain" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                </div>
+
+                <!-- Item 7 -->
+                <div class="gallery-item" onclick="openModal('modalMerch7')">
+                    <div class="item-image">
+                        <img src="D:\VIR\Virginia Confección Web\M3\image\M7.png" alt="Bag" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Botones de navegación -->
+        <div class="gallery-nav">
+            <button class="nav-btn" onclick="scrollGallery('galleryMerch', -300)">❮</button>
+            <button class="nav-btn" onclick="scrollGallery('galleryMerch', 300)">❯</button>
+        </div>
+    </section>
+
+    <!-- MODALES PARA MERCH -->
+    <!-- Modal Merch 1 -->
+    <div id="modalMerch1" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('modalMerch1')">&times;</span>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <img src="D:\VIR\Virginia Confección Web\M3\image\M1.png" alt="Light Stick">
+                </div>
+                <div class="modal-info">
+                    <h2>TWICE - RED WHISPERS</h2>
+                    <p class="album-info">Tipo: <strong>2026 SEASON'S GREETINGS</strong></p>
+                    <p class="release-date">Fecha de lanzamiento: <strong>23 Diciembre 2025</strong></p>
+                    <p class="description">Incluye: photocard 1 set (9ea)- applemusic gift special</p>
+                    <div class="modal-price">64,99 €</div>
+                    <button class="pre-order-btn" onclick="handleMerchOrder('BTS Official Light Stick')">Hacer Pre-order</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Merch 2 -->
+    <div id="modalMerch2" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('modalMerch2')">&times;</span>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <img src="D:\VIR\Virginia Confección Web\M3\image\M2.png" alt="Hoodie">
+                </div>
+                <div class="modal-info">
+                    <h2>STRAY KIDS - dominATE : celebrATE WORLD TOUR OFFICIAL MD</h2>
+                    <p class="album-info">Tipo: <strong>PHOTOCARD HOLDER</strong></p>
+                    <p class="release-date">Fecha de lazamiento: <strong>12 Febrero 2026</strong></p>
+                    <p class="description">Artículo de colección, proteje y exhibe tu photocard de tu favorito.</p>
+                    <div class="modal-price">34,00 €</div>
+                    <button class="pre-order-btn" onclick="handleMerchOrder('BLACKPINK Official Tour Hoodie')">Hacer Pre-order</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Merch 3 -->
+    <div id="modalMerch3" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('modalMerch3')">&times;</span>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <img src="D:\VIR\Virginia Confección Web\M3\image\M3.png" alt="Photocard Set">
+                </div>
+                <div class="modal-info">
+                    <h2>STRAY KIDS - dominATE : celebrATE WORLD TOUR OFFICIAL MD</h2>
+                    <p class="album-info">Tipo: <strong>SKZOO PHOTOCARD TINCASE</strong></p>
+                    <p class="release-date">Fecha de lanzamiento: <strong>12 Febrero 2026</strong></p>
+                    <p class="description">Para guardar la photocard de tu favorito y exhibirla.</p>
+                    <div class="modal-price">24,99 €</div>
+                    <button class="pre-order-btn" onclick="handleMerchOrder('TWICE Official Photocard Set')">Hacer Pre-order</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Merch 4 -->
+    <div id="modalMerch4" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('modalMerch4')">&times;</span>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <img src="D:\VIR\Virginia Confección Web\M3\image\M4.png" alt="Poster">
+                </div>
+                <div class="modal-info">
+                    <h2>STRAY KIDS - dominATE : celebrATE WORLD TOUR OFFICIAL MD</h2>
+                    <p class="album-info">Tipo: <strong>SKZOO PLUSH BAG</strong></p>
+                    <p class="release-date">Fecha de lanzamiento <strong>12 Febrero 2026</strong></p>
+                    <p class="description">Mochila de peluche SKZOO, para llevar contigo a tu favorito.</p>
+                    <div class="modal-price">12,99 €</div>
+                    <button class="pre-order-btn" onclick="handleMerchOrder('STRAY KIDS Official Poster')">Hacer Pre-order</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Merch 5 -->
+    <div id="modalMerch5" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('modalMerch5')">&times;</span>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <img src="D:\VIR\Virginia Confección Web\M3\image\M5.png" alt="T-shirt">
+                </div>
+                <div class="modal-info">
+                    <h2>KPOP DEMON HUNTERS </h2>
+                    <p class="album-info">Tipo: <strong>OFFICIAL LIGHT STICK MD</strong></p>
+                    <p class="release-date">Fecha de lanzamiento: <strong>28 de noviembre</strong></p>
+                    <p class="description">Palo de luz de las Huntrix. Anima a tus favoritas con el.</p>
+                    <div class="modal-price">84,00 €</div>
+                    <button class="pre-order-btn" onclick="handleMerchOrder('ENHYPEN Official T-shirt')">Hacer Pre-order</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Merch 6 -->
+    <div id="modalMerch6" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('modalMerch6')">&times;</span>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <img src="D:\VIR\Virginia Confección Web\M3\image\M6.png" alt="Keychain">
+                </div>
+                <div class="modal-info">
+                    <h2>SUPER JUNIOR</h2>
+                    <p class="album-info">Tipo: <strong>OFFICIAL LIGHT STICK VER. 2.0</strong></p>
+                    <p class="release-date">Fecha de lanzamiento: <strong>Julio 2025</strong></p>
+                    <p class="description">Palo de luz. Anima a tus favoritos con el.</p>
+                    <div class="modal-price">75,00 €</div>
+                    <button class="pre-order-btn" onclick="handleMerchOrder('ATEEZ Official Keychain Set')">Comprar Ahora</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Merch 7 -->
+    <div id="modalMerch7" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('modalMerch7')">&times;</span>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <img src="D:\VIR\Virginia Confección Web\M3\image\M7.png" alt="Bag">
+                </div>
+                <div class="modal-info">
+                    <h2>BT21 INSIDE MANG</h2>
+                    <p class="album-info">Tipo: <strong>Peluche</strong></p>
+                    <p class="description">BT21 Inside MANG Plush Toy is 17cm in size and will fill your heart with joy.</p>
+                    <div class="modal-price">22,99 €</div>
+                    <button class="pre-order-btn" onclick="handleMerchOrder('NEWJEANS Official Tote Bag')">Comprar Ahora</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SECCIÓN OFERTAS -->
+    <section class="news-section" id="dmgsales">
+        <h2 class="section-title">OFERTAS ESPECIALES</h2>
+        
+        <div class="gallery-wrapper">
+            <div class="gallery-container" id="galleryOffers">
+                <!-- Item 1 -->
+                <div class="gallery-item" onclick="openModal('modalOffer1')">
+                    <div class="item-image">
+                        <img src="D:\VIR\Virginia Confección Web\M3\image\O1.png" alt="Oferta 1" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="gallery-item" onclick="openModal('modalOffer2')">
+                    <div class="item-image">
+                        <img src="D:\VIR\Virginia Confección Web\M3\image\O2.png" alt="Oferta 2" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="gallery-item" onclick="openModal('modalOffer3')">
+                    <div class="item-image">
+                        <img src="D:\VIR\Virginia Confección Web\M3\image\O3.png" alt="Oferta 3" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                </div>
+
+                <!-- Item 4 -->
+                <div class="gallery-item" onclick="openModal('modalOffer4')">
+                    <div class="item-image">
+                        <img src="D:\VIR\Virginia Confección Web\M3\image\O4.png" alt="Oferta 4" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                </div>
+
+                <!-- Item 5 -->
+                <div class="gallery-item" onclick="openModal('modalOffer5')">
+                    <div class="item-image">
+                        <img src="D:\VIR\Virginia Confección Web\M3\image\O5.png" alt="Oferta 5" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                </div>
+
+                <!-- Item 6 -->
+                <div class="gallery-item" onclick="openModal('modalOffer6')">
+                    <div class="item-image">
+                        <img src="D:\VIR\Virginia Confección Web\M3\image\O6.png" alt="Oferta 6" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                </div>
+
+                <!-- Item 7 -->
+                <div class="gallery-item" onclick="openModal('modalOffer7')">
+                    <div class="item-image">
+                        <img src="D:\VIR\Virginia Confección Web\M3\image\O7.png" alt="Oferta 7" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Botones de navegación -->
+        <div class="gallery-nav">
+            <button class="nav-btn" onclick="scrollGallery('galleryOffers', -300)">❮</button>
+            <button class="nav-btn" onclick="scrollGallery('galleryOffers', 300)">❯</button>
+        </div>
+    </section>
+
+    <!-- MODALES PARA OFERTAS -->
+    <!-- Modal Offer 1 -->
+    <div id="modalOffer1" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('modalOffer1')">&times;</span>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <img src="D:\VIR\Virginia Confección Web\M3\image\O1.png" alt="Oferta 1">
+                </div>
+                <div class="modal-info">
+                    <h2>TOZ - FLARE 1ST MINI ALBUM</h2>
+                    <p class="album-info">Estado: <strong>Defectuoso - Descolorido por el sol</strong></p>
+                    <p class="release-date">Condición: <strong>Contenido intacto</strong></p>
+                    <p class="description">Álbum con embalaje exterior dañado pero contenido interno en perfecto estado. Incluye todos los items: CD, photobook, photocards. ¡Oportunidad única!</p>
+                    <div class="modal-price"><span style="text-decoration: line-through; color: #999; font-size: 1.2rem;">31,95 €</span> <span style="color: #e74c3c; font-size: 1.5rem;">11,90 €</span></div>
+                    <button class="pre-order-btn" onclick="handleOfferOrder('Album Defectuoso -30%')">Comprar Oferta</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Offer 2 -->
+    <div id="modalOffer2" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('modalOffer2')">&times;</span>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <img src="D:\VIR\Virginia Confección Web\M3\image\O2.png" alt="Oferta 2">
+                </div>
+                <div class="modal-info">
+                    <h2>ITZY - GIRLS WILL BE GIRLS ALBUM BOX VER</h2>
+                    <p class="album-info">Estado: <strong>Imperfecto - Pequeños golpes en la caja</strong></p>
+                    <p class="release-date">Condición: <strong>Contenido intacto</strong></p>
+                    <p class="description">Álbum con embalaje exterior dañado pero contenido interno en perfecto estado. Incluye todos los items: CD, photobook, photocards. ¡Oportunidad única!</p>
+                    <div class="modal-price"><span style="text-decoration: line-through; color: #999; font-size: 1.2rem;">39,99 €</span> <span style="color: #e74c3c; font-size: 1.5rem;">19,95 €</span></div>
+                    <button class="pre-order-btn" onclick="handleOfferOrder('Merch Imperfecto -25%')">Comprar Oferta</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Offer 3 -->
+    <div id="modalOffer3" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('modalOffer3')">&times;</span>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <img src="D:\VIR\Virginia Confección Web\M3\image\O3.png" alt="Oferta 3">
+                </div>
+                <div class="modal-info">
+                    <h2>NMIXX - Fe3O4 : STICK OUT 3RD EP ALBUM LIMITED</h2>
+                    <p class="album-info">Estado: <strong>Abierto</strong></p>
+                    <p class="release-date">Condición: <strong>Nuevo en caja</strong></p>
+                    <p class="description">Contiene una bolsa de PVC, dos mini CDs dentro de un sobre, un libro de fotos, un llavero de PVC, un llavero con el símbolo del álbum, un set de 11 pegatinas y dos photocard </p>
+                    <div class="modal-price"><span style="text-decoration: line-through; color: #999; font-size: 1.2rem;">34,95 €</span> <span style="color: #e74c3c; font-size: 1.5rem;">27,95 €</span></div>
+                    <button class="pre-order-btn" onclick="handleOfferOrder('Pack Especial -40%')">Comprar Oferta</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Offer 4 -->
+    <div id="modalOffer4" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('modalOffer4')">&times;</span>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <img src="D:\VIR\Virginia Confección Web\M3\image\O4.png" alt="Oferta 4">
+                </div>
+                <div class="modal-info">
+                    <h2>ATEEZ - GOLDEN HOUR : PART.1 10TH MINI ALBUM WORK TO LIVE VER</h2>
+                    <p class="album-info">Estado: <strong>Daño en packaging</strong></p>
+                    <p class="release-date">Condición: <strong>Contenido perfecto</strong></p>
+                    <p class="description">Contiene el CD con seis canciones, un libro de 120 páginas, una invitación, un set de marco de fotos y postales, un sobre con contenido, una postal (aleatoria), una tarjeta fotográfica A (aleatoria), una tarjeta fotográfica Z (aleatoria), una pegatina de sello, una pegatina de logotipo y un marcapáginas.</p>
+                    <div class="modal-price"><span style="text-decoration: line-through; color: #999; font-size: 1.2rem;">89,99 €</span> <span style="color: #e74c3c; font-size: 1.5rem;">69,95 €</span></div>
+                    <button class="pre-order-btn" onclick="handleOfferOrder('Edición Dañada -35%')">Comprar Oferta</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Offer 5 -->
+    <div id="modalOffer5" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('modalOffer5')">&times;</span>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <img src="D:\VIR\Virginia Confección Web\M3\image\O5.png" alt="Oferta 5">
+                </div>
+                <div class="modal-info">
+                    <h2>BTS JIN - ECHO 2ND SOLO MINI ALBUM STANDARD</h2>
+                    <p class="album-info">Estado: <strong>Daño en packaging</strong></p>
+                    <p class="release-date">Condición: <strong>Contenido perfecto</strong></p>
+                    <p class="description">Contiene una caja, el CD, un libro de fotos de 76 páginas, una postal, un libro de letras de 20 páginas, un sobre, 2 paquetes de pegatinas y 2 tarjetas fotográficas.</p>
+                    <div class="modal-price"><span style="text-decoration: line-through; color: #999; font-size: 1.2rem;">45,99 €</span> <span style="color: #e74c3c; font-size: 1.5rem;">22,99 €</span></div>
+                    <button class="pre-order-btn" onclick="handleOfferOrder('Stock Limpia -50%')">Comprar Oferta</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Offer 6 -->
+    <div id="modalOffer6" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('modalOffer6')">&times;</span>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <img src="D:\VIR\Virginia Confección Web\M3\image\O6.png" alt="Oferta 6">
+                </div>
+                <div class="modal-info">
+                    <h2>ENHYPEN PIECES OF MEMORIES: STEP 1 DVD</h2>
+                    <p class="album-info">Estado: <strong>Daño en packaging</strong></p>
+                    <p class="release-date">Condición: <strong>Contenido perfecto</strong></p>
+                    <p class="description">Contiene: 3 discos, un fotolibro y un código digital</p>
+                    <div class="modal-price"><span style="text-decoration: line-through; color: #999; font-size: 1.2rem;">67,95 €</span> <span style="color: #e74c3c; font-size: 1.5rem;">48,90 €</span></div>
+                    <button class="pre-order-btn" onclick="handleOfferOrder('Outlet Especial -45%')">Comprar Oferta</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Offer 7 -->
+    <div id="modalOffer7" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('modalOffer7')">&times;</span>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <img src="D:\VIR\Virginia Confección Web\M3\image\O7.png" alt="Oferta 7">
+                </div>
+                <div class="modal-info">
+                    <h2>BTS DICON DFESTA MINI EDITION</h2>
+                    <p class="album-info">Estado: <strong>Daño en packaging</strong></p>
+                    <p class="release-date">Condición: <strong>Contenido dañado</strong></p>
+                    <p class="description">El interior del binder está dañado por un error en el proceso de producción.</p>
+                    <div class="modal-price"><span style="text-decoration: line-through; color: #999; font-size: 1.2rem;">58,95 €</span> <span style="color: #e74c3c; font-size: 1.5rem;">45,90 €</span></div>
+                    <button class="pre-order-btn" onclick="handleOfferOrder('Últimas Unidades -60%')">Comprar Oferta</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hero Section 1 -->
+    <section class="hero-section hero-1" >
+        <div class="hero-content">
+            <h1 class="hero-title">¿No ves el álbum que te gustaría?</h1>
+            <p class="hero-text">Explora nuestra colección completa y descubre música que se adapte a tus gustos. Tenemos desde clásicos atemporales hasta los últimos lanzamientos.</p>
+            <a href="indexform.html" class="cta-button">Rellena el formulario</a>
+        </div>
+    </section>
+
+    <!-- Hero Section 2 -->
+    <section class="hero-section hero-2" id="eventos">
+        <div class="hero-content">
+            <h1 class="hero-title">¿Quieres saber cuál será el próximo K-PLAN?</h1>
+            <p class="hero-text">Mantente informado sobre todos los eventos y actividades relacionadas con el K-Pop en Barcelona y alrededores.</p>
+            <a href="indexplan.html" class="cta-button">Saber más</a>
+        </div>
+    </section>
+
+    <!-- Hero Section 3 -->
+    <section class="hero-section hero-3" id="sobre-nosotras">
+        <div class="hero-content">
+            <h1 class="hero-title">¿Quieres crear tu propio merch personalizado?</h1>
+            <p class="hero-text">Conecta con nosotros y descubre cómo puedes crear merch único para ti o tu comunidad de fans. Estamos aquí para hacer realidad tus ideas.</p>
+            <a href="indexpresupuesto.html" class="cta-button">Consulta nuestros planes</a>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="kbarna-footer">
+    <div class="footer-container">
+        <!-- Primera sección: Shop, About, Contacto, Ayuda -->
+        <div class="footer-main">
+            <div class="footer-section">
+                <h3>Shop</h3>
+                <ul>
+                    <li><a href="#albums">Álbumes</a></li>
+                    <li><a href="#merch">Merchandising</a></li>
+                    <li><a href="#news">Pre-orders</a></li>
+                    <li><a href="#dmgsales">Ofertas</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>About</h3>
+                <div class="footer-subsection">
+                    <h4>Búsqueda</h4>
+                    <ul>
+                        <li><a href="#">Política de Envío</a></li>
+                        <li><a href="#">Política de Cambio y Devolución</a></li>
+                        <li><a href="#">Política de Pre-Orden</a></li>
+                    </ul>
+                </div>
+                <div class="footer-subsection">
+                    <h4>Sobre Nosotros</h4>
+                    <ul>
+                        <li><a href="#">Garantía 100% Original</a></li>
+                        <li><a href="#">Métodos de Pago</a></li>
+                        <li><a href="#">Política de Privacidad</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Contacto</h3>
+                <div class="contact-info">
+                    <p><strong>K-BARNA STORE</strong></p>
+                    <p>Calle Carreteria 67 Local 1</p>
+                    <p>29008 Barcelona</p>
+                    <p>info@kbarna.es</p>
+                    <p>+34 123 456 789</p>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Ayuda</h3>
+                <ul>
+                    <li><a href="#">Preguntas frecuentes</a></li>
+                    <li><a href="#">Contáctanos</a></li>
+                    <li><a href="#">Términos del servicio</a></li>
+                    <li><a href="#">Aviso Legal</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <!-- Tercera sección: Copyright -->
+        <div class="footer-bottom">
+            <div class="copyright">
+                <p>&copy; 2025. K-Barna España. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </div>
+</footer>
+
+
+
+
+  	<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
